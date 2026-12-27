@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.133.1](https://github.com/openfoodfacts/openfoodfacts-server/compare/v2.133.0...v2.133.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* Add graph validation ([#15208](https://github.com/openfoodfacts/openfoodfacts-server/issues/15208)) ([2322aad](https://github.com/openfoodfacts/openfoodfacts-server/commit/2322aad1a180cc87fc1d01ba95eb43ba58973d60))
+
 ## [2.133.0](https://github.com/openfoodfacts/openfoodfacts-server/compare/v2.132.0...v2.133.0) (2026-12-26)
 
 
