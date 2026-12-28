@@ -44,6 +44,10 @@ use JSON::MaybeXS;
 ProductOpener::Display::init_request();
 
 my $term = decode utf8 => single_param('term');
+if (defined $term) {
+	# ignore leading and trailing whitespace
+	$term =~ s/^\s+|\s+$//g;
+}
 
 my @options = @{get_countries_options_list($lc, undef)};
 if (defined $term and $term ne '') {

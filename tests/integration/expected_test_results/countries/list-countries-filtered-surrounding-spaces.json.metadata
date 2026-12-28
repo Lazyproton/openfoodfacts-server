@@ -1,0 +1,11 @@
+{
+   "api_call" : {
+      "body" : null,
+      "content-type" : null,
+      "method" : "GET",
+      "parameters" : {
+         "term" : " Finland "
+      },
+      "path" : "/cgi/countries.pl"
+   }
+}
